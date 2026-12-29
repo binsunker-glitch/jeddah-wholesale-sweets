@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>جملة حلويات جدة | توريد التموينات والبقالات</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <div>
+        <h1>جملة حلويات جدة (B2B)</h1>
+        <p class="subtitle">توريد مباشر للتموينات والبقالات داخل جدة — الأسعار شاملة ضريبة 15% في السلة</p>
+      </div>
+      <button id="open-cart-btn" class="cart-btn">
+        سلة الطلب (<span id="cart-count">0</span>)
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="filters">
+      <input type="text" id="search-input" placeholder="ابحث عن منتج (مثال: شوكولاتة، بسكويت، مصاص)..." />
+      <select id="category-filter">
+        <option value="all">جميع الأقسام</option>
+        <option value="شوكولاتة">شوكولاتة</option>
+        <option value="بسكويت وويفر">بسكويت وويفر</option>
+        <option value="حلويات أطفال">حلويات أطفال</option>
+        <option value="مستورد وهبة">مستورد وهبة</option>
+      </select>
+    </section>
+
+    <section id="products-grid" class="products-grid">
+      <!-- تُعرض المنتجات تلقائياً عبر app.js -->
+    </section>
+  </main>
+
+  <!-- سلة الطلب الجانبية -->
+  <aside id="cart-drawer" class="cart-drawer hidden">
+    <div class="cart-header">
+      <h2>سلة طلب الجملة</h2>
+      <button id="close-cart-btn" class="close-btn">&times;</button>
+    </div>
+
+    <div id="cart-items" class="cart-items"></div>
+
+    <div class="cart-summary">
+      <div class="summary-row">
+        <span>المجموع قبل الضريبة:</span>
+        <span id="subtotal-amount">0.00 ر.س</span>
+      </div>
+      <div class="summary-row">
+        <span>ضريبة القيمة المضافة (15%):</span>
+        <span id="vat-amount">0.00 ر.س</span>
+      </div>
+      <div class="summary-row total">
+        <span>الإجمالي شامل الضريبة:</span>
+        <span id="total-amount">0.00 ر.س</span>
+      </div>
+
+      <div class="customer-fields">
+        <input type="text" id="store-name" placeholder="اسم التموينات / البقالة" />
+        <input type="text" id="district" placeholder="الحي في جدة (مثال: الصفا، الحمراء، السلامة)" />
+      </div>
+
+      <button id="whatsapp-order-btn" class="whatsapp-btn">
+        إرسال الطلب عبر واتساب
+      </button>
+    </div>
+  </aside>
+
+  <div id="overlay" class="overlay hidden"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
